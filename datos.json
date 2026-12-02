@@ -15,7 +15,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PRESH",
@@ -33,7 +33,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "30/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT RIO FR",
@@ -51,7 +51,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT RIO FR",
@@ -69,7 +69,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT BOJACA",
@@ -87,7 +87,25 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
+  },
+  {
+    "finca": "GHT BOJACA",
+    "elemento": "13003037",
+    "descripcion": "4CATAP81 TAPA TBC QUEENS",
+    "ow": "42298",
+    "orden_compra": "FL01. GZ - 30496",
+    "estado": "Despachado",
+    "fecha_despacho": "02/12/2026",
+    "hora_despacho": "05:59",
+    "cantidad_solicitada": "300",
+    "cantidad_despachada": "300",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803118",
+    "fecha_estimada_despacho": "",
+    "fecha_entrega": "01/12/2026",
+    "porcentaje_global": 99,
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT BOJACA",
@@ -95,17 +113,17 @@
     "descripcion": "4CATAP95 TAPA 1/4 .DESIGNER C720",
     "ow": "43282",
     "orden_compra": "FL01. GZ - 30496",
-    "estado": "Producido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
+    "estado": "Despachado",
+    "fecha_despacho": "01/12/2026",
+    "hora_despacho": "20:12",
     "cantidad_solicitada": "120",
-    "cantidad_despachada": "",
-    "porcentaje_despachado": 0,
-    "nota_despacho": "",
+    "cantidad_despachada": "120",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803081",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PARDO",
@@ -113,17 +131,17 @@
     "descripcion": "4CATAP95 TAPA 1/4 .DESIGNER C720",
     "ow": "43282",
     "orden_compra": "SB01. GS - 39372",
-    "estado": "Producido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
+    "estado": "Despachado",
+    "fecha_despacho": "01/12/2026",
+    "hora_despacho": "20:12",
     "cantidad_solicitada": "210",
-    "cantidad_despachada": "",
-    "porcentaje_despachado": 0,
-    "nota_despacho": "",
+    "cantidad_despachada": "210",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803083",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PARDO",
@@ -131,17 +149,17 @@
     "descripcion": "4CATAP81 TAPA TBC QUEENS",
     "ow": "42298",
     "orden_compra": "SB01. GS - 39372",
-    "estado": "Parcialmente despachado",
-    "fecha_despacho": "28/11/2026",
-    "hora_despacho": "16:27",
+    "estado": "Despachado",
+    "fecha_despacho": "02/12/2026",
+    "hora_despacho": "05:59",
     "cantidad_solicitada": "990",
-    "cantidad_despachada": "900",
-    "porcentaje_despachado": 91,
-    "nota_despacho": "802790",
+    "cantidad_despachada": "990",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "802790, 803119",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PARDO",
@@ -159,7 +177,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT ACACIA",
@@ -167,17 +185,17 @@
     "descripcion": "4CATAP95 TAPA 1/4 .DESIGNER C720",
     "ow": "43282",
     "orden_compra": "FA01. GK - 43212",
-    "estado": "Producido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
+    "estado": "Despachado",
+    "fecha_despacho": "01/12/2026",
+    "hora_despacho": "08:59",
     "cantidad_solicitada": "150",
-    "cantidad_despachada": "",
-    "porcentaje_despachado": 0,
-    "nota_despacho": "",
+    "cantidad_despachada": "150",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803034",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT FALCON",
@@ -195,7 +213,25 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
+  },
+  {
+    "finca": "GHT UBATE",
+    "elemento": "13003037",
+    "descripcion": "4CATAP81 TAPA TBC QUEENS",
+    "ow": "42298",
+    "orden_compra": "UB01. GX - 24856",
+    "estado": "Despachado",
+    "fecha_despacho": "02/12/2026",
+    "hora_despacho": "04:03",
+    "cantidad_solicitada": "60",
+    "cantidad_despachada": "60",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803112",
+    "fecha_estimada_despacho": "",
+    "fecha_entrega": "01/12/2026",
+    "porcentaje_global": 99,
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT LUISA",
@@ -203,17 +239,35 @@
     "descripcion": "4CATAP108 TAPA STD FALCON 97 X 48 X 21  CAB 2",
     "ow": "42302",
     "orden_compra": "SZ01. X3 - 33134",
-    "estado": "Parcialmente despachado",
-    "fecha_despacho": "29/11/2026",
-    "hora_despacho": "22:22",
+    "estado": "Despachado",
+    "fecha_despacho": "02/12/2026",
+    "hora_despacho": "03:48",
     "cantidad_solicitada": "1000",
-    "cantidad_despachada": "160",
-    "porcentaje_despachado": 16,
-    "nota_despacho": "802883",
+    "cantidad_despachada": "1000",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "802883, 803108",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
+  },
+  {
+    "finca": "GHT TANDIL",
+    "elemento": "13003037",
+    "descripcion": "4CATAP81 TAPA TBC QUEENS",
+    "ow": "42298",
+    "orden_compra": "TN01. GV - 42891",
+    "estado": "Despachado",
+    "fecha_despacho": "02/12/2026",
+    "hora_despacho": "04:03",
+    "cantidad_solicitada": "600",
+    "cantidad_despachada": "600",
+    "porcentaje_despachado": 100,
+    "nota_despacho": "803111",
+    "fecha_estimada_despacho": "",
+    "fecha_entrega": "01/12/2026",
+    "porcentaje_global": 99,
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MG",
@@ -231,7 +285,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MG",
@@ -249,7 +303,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT FLOVAL",
@@ -267,7 +321,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT DESIGN",
@@ -285,7 +339,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "04/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT DESIGN",
@@ -303,7 +357,25 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "04/12/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
+  },
+  {
+    "finca": "GHT J CHIA",
+    "elemento": "11215221",
+    "descripcion": "4CATAP75 TAPA 1/4 FLOREXPO  C720",
+    "ow": "42550",
+    "orden_compra": "CH01. G4 - 50849",
+    "estado": "Parcialmente despachado",
+    "fecha_despacho": "01/12/2026",
+    "hora_despacho": "13:28",
+    "cantidad_solicitada": "150",
+    "cantidad_despachada": "149",
+    "porcentaje_despachado": 99,
+    "nota_despacho": "798053, 798273, 803054",
+    "fecha_estimada_despacho": "",
+    "fecha_entrega": "13/10/2026",
+    "porcentaje_global": 99,
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT FALCON",
@@ -321,7 +393,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "10/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT FALCON",
@@ -339,7 +411,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "18/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT CASABL",
@@ -357,7 +429,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "18/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT RIO FR",
@@ -375,7 +447,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT RIO FR",
@@ -393,7 +465,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT BOJACA",
@@ -411,7 +483,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MELODY",
@@ -429,7 +501,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PARDO",
@@ -447,7 +519,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT GENERA",
@@ -465,7 +537,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT PLANIC",
@@ -483,7 +555,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT UBATE",
@@ -501,7 +573,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT TANDIL",
@@ -519,7 +591,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT TANDIL",
@@ -537,7 +609,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MG",
@@ -555,7 +627,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MG",
@@ -573,7 +645,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT CHIA",
@@ -591,7 +663,7 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   },
   {
     "finca": "GHT MANA",
@@ -609,6 +681,6 @@
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
     "porcentaje_global": 99,
-    "despachos_hasta": "01/12/2026 10:23"
+    "despachos_hasta": "02/12/2026 08:30"
   }
 ]
