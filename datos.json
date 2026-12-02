@@ -14,7 +14,7 @@
     "nota_despacho": "802821",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -32,7 +32,7 @@
     "nota_despacho": "",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "30/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -50,7 +50,7 @@
     "nota_despacho": "802811, 802867",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -68,7 +68,7 @@
     "nota_despacho": "802869, 802874, 802886, 803026",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -86,7 +86,7 @@
     "nota_despacho": "802903",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -104,7 +104,7 @@
     "nota_despacho": "",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -122,7 +122,7 @@
     "nota_despacho": "",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -140,7 +140,7 @@
     "nota_despacho": "802790",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -158,7 +158,7 @@
     "nota_despacho": "802826",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -176,7 +176,7 @@
     "nota_despacho": "",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -194,7 +194,7 @@
     "nota_despacho": "802522",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -212,7 +212,7 @@
     "nota_despacho": "802883",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -230,7 +230,7 @@
     "nota_despacho": "802764, 802930",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -248,7 +248,7 @@
     "nota_despacho": "803025",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -266,7 +266,7 @@
     "nota_despacho": "802718, 802936",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "01/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -284,7 +284,7 @@
     "nota_despacho": "",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "04/12/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -302,25 +302,7 @@
     "nota_despacho": "802982",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "04/12/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT TANDIL",
-    "elemento": "12108701",
-    "descripcion": "4CATAP131 TAPA TBC GOLDEN NEW",
-    "ow": "42967",
-    "orden_compra": "PM01. GV - 42276",
-    "estado": "Parcialmente despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:07",
-    "cantidad_solicitada": "90",
-    "cantidad_despachada": "87",
-    "porcentaje_despachado": 97,
-    "nota_despacho": "800882, 802325",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "27/10/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -338,7 +320,7 @@
     "nota_despacho": "800883, 802666",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "10/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -356,7 +338,7 @@
     "nota_despacho": "801597, 801788, 802994",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "18/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -374,7 +356,7 @@
     "nota_despacho": "801600, 802828",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "18/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -392,7 +374,7 @@
     "nota_despacho": "802704",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -410,7 +392,7 @@
     "nota_despacho": "802704",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -428,7 +410,7 @@
     "nota_despacho": "802903",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -446,7 +428,7 @@
     "nota_despacho": "802539",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -464,7 +446,7 @@
     "nota_despacho": "802904",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -482,79 +464,7 @@
     "nota_despacho": "802345, 802723",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT GENERA",
-    "elemento": "12108701",
-    "descripcion": "4CATAP131 TAPA TBC GOLDEN NEW",
-    "ow": "43180",
-    "orden_compra": "FG01. GB - 16429",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "11:20",
-    "cantidad_solicitada": "90",
-    "cantidad_despachada": "90",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802345",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT ACACIA",
-    "elemento": "13021385",
-    "descripcion": "TAPA CUARTO SOLE FARMS NUEVA IMPRESIÓN",
-    "ow": "43192",
-    "orden_compra": "LC01. GK - 43086",
-    "estado": "Pedido recibido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
-    "cantidad_solicitada": "60",
-    "cantidad_despachada": "-1",
-    "porcentaje_despachado": -2,
-    "nota_despacho": "802328",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT ACACIA",
-    "elemento": "12199801",
-    "descripcion": "4CACAJ52  FOLDER 1/8 GOLDEN NEW",
-    "ow": "43182",
-    "orden_compra": "FA01. GK - 43085",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "11:20",
-    "cantidad_solicitada": "30",
-    "cantidad_despachada": "30",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802346",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT QUALIT",
-    "elemento": "12108701",
-    "descripcion": "4CATAP131 TAPA TBC GOLDEN NEW",
-    "ow": "43180",
-    "orden_compra": "QA01. GP - 25256",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:45",
-    "cantidad_solicitada": "120",
-    "cantidad_despachada": "120",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802334",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -572,7 +482,7 @@
     "nota_despacho": "802332, 802700",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -590,7 +500,7 @@
     "nota_despacho": "802523",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -608,7 +518,7 @@
     "nota_despacho": "802698",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -626,43 +536,7 @@
     "nota_despacho": "802968",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT J CHIA",
-    "elemento": "10852201",
-    "descripcion": "4CABAS34 BASE 1/4",
-    "ow": "43170",
-    "orden_compra": "CH01. G4 - 51027",
-    "estado": "Producido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
-    "cantidad_solicitada": "300",
-    "cantidad_despachada": "-5",
-    "porcentaje_despachado": -2,
-    "nota_despacho": "802335",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT MG",
-    "elemento": "12009801",
-    "descripcion": "4CATAPF122 TAPA 1/4  POLO FARMS 97",
-    "ow": "43176",
-    "orden_compra": "SC01. GM - 103617",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:37",
-    "cantidad_solicitada": "180",
-    "cantidad_despachada": "180",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802330",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -680,7 +554,7 @@
     "nota_despacho": "802764",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -698,61 +572,7 @@
     "nota_despacho": "802900",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT MG",
-    "elemento": "13019730",
-    "descripcion": "4CATAP150 TAPA CUARTO REFORZADA BENCHMARK 105X26X15 C930",
-    "ow": "43190",
-    "orden_compra": "HA01. GM - 103618",
-    "estado": "Parcialmente despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:37",
-    "cantidad_solicitada": "600",
-    "cantidad_despachada": "330",
-    "porcentaje_despachado": 55,
-    "nota_despacho": "802329",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT MG",
-    "elemento": "13019730",
-    "descripcion": "4CATAP150 TAPA CUARTO REFORZADA BENCHMARK 105X26X15 C930",
-    "ow": "43190",
-    "orden_compra": "SC01. GM - 103617",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:37",
-    "cantidad_solicitada": "330",
-    "cantidad_despachada": "330",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802330",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT CHIA",
-    "elemento": "13028563",
-    "descripcion": "4CATAP172 TAPA 1-4 THE VALLEY SPRINGS 97X24X10.5",
-    "ow": "43149",
-    "orden_compra": "GR18. G8 - 51052",
-    "estado": "Producido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
-    "cantidad_solicitada": "420",
-    "cantidad_despachada": "-60",
-    "porcentaje_despachado": -14,
-    "nota_despacho": "802362",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -770,43 +590,7 @@
     "nota_despacho": "802460",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT CHIA",
-    "elemento": "13029010",
-    "descripcion": "4CATAP174 TA-THE VALLEY SPRINGS STD",
-    "ow": "43193",
-    "orden_compra": "GR18. G8 - 51052",
-    "estado": "Pedido recibido",
-    "fecha_despacho": "",
-    "hora_despacho": "",
-    "cantidad_solicitada": "420",
-    "cantidad_despachada": "-420",
-    "porcentaje_despachado": -100,
-    "nota_despacho": "802323",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
-    "despachos_hasta": "01/12/2026 10:23"
-  },
-  {
-    "finca": "GHT AJIBE",
-    "elemento": "11215221",
-    "descripcion": "4CATAP75 TAPA 1/4 FLOREXPO  C720",
-    "ow": "43173",
-    "orden_compra": "AL01. G1 - 33954",
-    "estado": "Despachado",
-    "fecha_despacho": "24/11/2026",
-    "hora_despacho": "09:45",
-    "cantidad_solicitada": "90",
-    "cantidad_despachada": "90",
-    "porcentaje_despachado": 100,
-    "nota_despacho": "802333",
-    "fecha_estimada_despacho": "",
-    "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   },
   {
@@ -824,7 +608,7 @@
     "nota_despacho": "802693",
     "fecha_estimada_despacho": "",
     "fecha_entrega": "24/11/2026",
-    "porcentaje_global": 86,
+    "porcentaje_global": 99,
     "despachos_hasta": "01/12/2026 10:23"
   }
 ]
